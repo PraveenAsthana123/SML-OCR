@@ -1,16 +1,69 @@
 # SML-OCR
-A project that reads historical books character and make classification. The formal competition is in Kaggle.
 
-Optical Character Recognition (OCR) is an important machine learning application which converts an image of a printed document into text. This is a useful tool for digitising vast collections of books such as in libraries, meaning that text can be used efficiently for efficient searching and other applications. While OCR for modern documents is largely a solved problem, it remains very challenging case for historical documents. Early printing presses required manual selection and placement of each of the characters by the printer, and features wandering baselines,1 ink splodges, use of odd fonts and caligraphic capitals, and the use of characters that are no longer in use in modern texts. See the figure below for an example. Added to this scanning artefacts such as ghosting of the reverse page and the curvature of the page towards the spine are often a problem. Together these issues mean that off the shelf application of modern OCR technologies produce mostly gibberish, and consequently is of little practical use.
-In this project you will develop character classifiers for several historical documents, each produced shortly after the advent of the printing press. Note that these documents are in different languages, use different fonts, and have other idiosyncrasies specific to their author and printer. Your job is to identify for a given bitmap image of a character the identity of that character.
+> Purpose: NOT DOCUMENTED in package.json. Add a one-line description.
 
-# Solution
-1. After preprocessing, we centered the images and reduce some noise
-2. we use cosine KNN to get around 80% accuracy
-3. We use random forest to get around 80% accuracy
-4. We use Convolutional Neural Network to get around 81% accuracy
-5. Use ensemble method to combine above 4 methods to get our final classifier
+> Generated from the repository code on 2026-12-24. Facts only; items marked NOT DOCUMENTED / NOT RUN were not found or not executed.
 
-A better method was the other group's that can improve the accuray further, which is that after CNN, they use SVM to classify CNN's result.
+## At a glance
 
-Another groups method also generates good accuracy, however, they put more effort in preprocessing images. The specific method is in the ppt.
+| Item | Status |
+|---|---|
+| Pages found | 0 |
+| API routes found | 0 |
+| Database | none detected |
+| Local AI (Ollama) referenced in code | no |
+| Tests present | NO TESTS FOUND |
+| CI workflow | no |
+| Dockerfile | no |
+| Lockfile | NO LOCKFILE |
+| Install + build (this audit) | NOT RUN (no package.json) |
+| Tailwind in dependencies | no |
+
+## Technology stack
+
+
+Full table with runtime, CI and schema: [docs/TECH_STACK.md](docs/TECH_STACK.md).
+
+## Architecture
+
+Context and container views: [docs/ARCHITECTURE.md](docs/ARCHITECTURE.md). Role views (solution, enterprise, security, GRC, strategy): [docs/architecture/](docs/architecture/).
+
+### Request flow
+
+```mermaid
+flowchart LR
+  B[Browser] --> P[Next.js page] --> R[API route]
+```
+
+More: [docs/FLOWCHARTS.md](docs/FLOWCHARTS.md) and [docs/SEQUENCE_DIAGRAMS.md](docs/SEQUENCE_DIAGRAMS.md).
+
+## Run it
+
+```bash
+npm install
+```
+
+Default URL: NOT DOCUMENTED (no -p in scripts)
+
+## Configuration
+
+No environment variables found in code.
+
+
+## Pages
+
+
+## API routes
+
+None found.
+
+## Known gaps
+
+- No tests found.
+- No lockfile: builds are not reproducible.
+- No CI workflow.
+- Security review, load test and accessibility audit: NOT RUN.
+
+## License
+
+Private repository. No licence granted.
